@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: dbc1f171127f8834b8aa6e9f522ad6b9
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: eeebebd743e28bc429672b3fc0cee9d8
+  - enabled: 1
+    path: Assets/Scenes/Level2.unity
+    guid: 2f5ce4aac03555d449086f95482fb49c
+  - enabled: 1
+    path: Assets/Scenes/Level3.unity
+    guid: ab2045434238165458d247a14a31d642
+  - enabled: 1
+    path: Assets/Scenes/Level4.unity
+    guid: b8ad362e4cfd01043ace3696aeb8cec5
+  - enabled: 1
+    path: Assets/Scenes/Level5.unity
+    guid: 33beccf806497984a8f91daa006a932d
+  - enabled: 1
+    path: Assets/Scenes/Level6.unity
+    guid: 315806f4af39b1f4e8d617a8623bba41
+  - enabled: 1
+    path: Assets/Scenes/Level7.unity
+    guid: b96c8b0e150dc5b48a8efcbe68935abc
+  - enabled: 1
+    path: Assets/Scenes/Level8.unity
+    guid: 6030fd3219b3b74428e31eb7fa40e5a7
+  - enabled: 1
+    path: Assets/Scenes/Level9.unity
+    guid: c9afbeff223a4064d9d6a90fabcd55a1
+  - enabled: 1
+    path: Assets/Scenes/Level10.unity
+    guid: 3db2a902bd6411c418d2e61438555bb8
+  - enabled: 1
+    path: Assets/Scenes/Level11.unity
+    guid: 927f7fcce2513d8439aa9b194421ed79
+  - enabled: 1
+    path: Assets/Scenes/Level12.unity
+    guid: e8096f27615a82b4e88b92205e1d53d1
+  - enabled: 1
+    path: Assets/Scenes/Level13.unity
+    guid: 0fa77ba8ac40f124a87345ea1cece299
+  - enabled: 1
+    path: Assets/Scenes/Level14.unity
+    guid: 41937a820d272f5488feec141bf79555
+  - enabled: 1
+    path: Assets/Scenes/Level15.unity
+    guid: c34cae82779dc36488c89ae2a9a713bc
+  - enabled: 1
+    path: Assets/Scenes/Level17.unity
+    guid: 6cbd0177544c8604faf760d7afbe8124
+  - enabled: 1
+    path: Assets/Scenes/Level18.unity
+    guid: bfc2fc8b44b6f1e4dafbaea8814a41d4
+  - enabled: 1
+    path: Assets/Scenes/Level19.unity
+    guid: 658506c6eedc12d46b369eb394f8a213
+  - enabled: 1
+    path: Assets/Scenes/Level20.unity
+    guid: 4fae34f5366095247be0d926ffa10684
+  m_configObjects: {}
